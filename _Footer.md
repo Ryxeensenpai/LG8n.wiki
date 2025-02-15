@@ -1,1 +1,0 @@
-*PS : If you already doing disable Vbmeta and flashing AB Prep Tools, you can skip to Installation OrangeFox and next Format data and flashing Rom.
