@@ -7,6 +7,15 @@
 - Download all packages (Rom, Vendor_boot, boot, AB Prep Tools, OrangeFox Recovery(img), vbmeta.img from stock rom)
 
 **Step 2 :**
+
+```bash
+PS : If you already doing disable Vbmeta
+and flashing AB Prep Tools,
+you can skip to Installation OrangeFox
+and next Format data and flashing Rom.
+```
+
+
 - Reboot your device to bootloader
 - Disable Vbmeta by writing command: 
 
