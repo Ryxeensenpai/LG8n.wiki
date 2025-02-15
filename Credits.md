@@ -2,4 +2,4 @@
 
 * Tree Sources: @shirayuki_428
 * Help & Fixing: Transsion Development, @HopeX23
-* All Members/Users Tecno Pova 4 Pro (If there are🗿)
+* All Members/Users Tecno Pova 4 Pro
