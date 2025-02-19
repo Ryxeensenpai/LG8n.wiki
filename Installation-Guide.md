@@ -40,7 +40,7 @@ fastboot reboot recovery
 - After you're in recovery, go to icon like folder and search your AB Prep Tools and flash
 __from this you now done first ever step to flash custom rom__
 
-- Next, go to icon trash can and select format data, type yes
+- Next, go to icon trash cane and select format data, type yes
 
 - After that back to icon folder and search your Rom.zip and flash
 
